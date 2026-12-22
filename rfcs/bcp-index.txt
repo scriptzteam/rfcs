@@ -5,7 +5,7 @@
                              BCP INDEX
                            -------------
 
-(CREATED ON: 12/17/2026.)
+(CREATED ON: 12/21/2026.)
 
 This file contains citations for all BCPs in numeric order.  The BCPs
 form a sub-series of the RFC document series, specifically those RFCs
@@ -2804,7 +2804,15 @@ BCPs and other RFCs may be obtained from https://www.rfc-editor.org.
 
 
 
-   [BCP249]   Best Current Practice 249 currently contains no RFCs
+   [BCP249]   Best Current Practice 249,
+              <https://www.rfc-editor.org/info/bcp249>.
+              At the time of writing, this BCP comprises the following:
+
+              R. Salz, M. Bishop, M. Kleidl, "Protecting Credentials with HTTP
+              APIs", BCP 249, RFC 10095, DOI 10.17487/RFC10095, December 2026,
+              <https://www.rfc-editor.org/info/rfc10095>.
+
+
 
    [BCP250]   Best Current Practice 250,
               <https://www.rfc-editor.org/info/bcp250>.
